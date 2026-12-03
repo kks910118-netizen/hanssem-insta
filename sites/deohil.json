@@ -1,0 +1,124 @@
+{
+ "out_dir": "/mnt/user-data/outputs/ig",
+ "title": "이천 부발읍 더힐",
+ "subtitle": "전원주택 신축 부엌·수납",
+ "tagline": "부엌 · 현관장 · 드레스룸 | 화이트에 그레이 월넛",
+ "tiles": [
+  {
+   "label": "부엌",
+   "photo": "/mnt/user-data/uploads/78dcba88-image.jpg",
+   "fx": 0.42
+  },
+  {
+   "label": "현관장",
+   "photo": "/mnt/user-data/uploads/f7b19a45-image.jpg",
+   "fy": 0.45
+  },
+  {
+   "label": "드레스룸",
+   "photo": "/mnt/user-data/uploads/8403deb9-image.jpg",
+   "fy": 0.5
+  }
+ ],
+ "slides": [
+  {
+   "key": "kitchen",
+   "photo": "/tmp/ig/p/k1full.jpg",
+   "tag": "01  ·  부엌",
+   "title": "밀란100 무드화이트 부엌",
+   "lines": [
+    "따뜻한 오프화이트 도어",
+    "일자 조리대 앞에 대면형 아일랜드"
+   ]
+  },
+  {
+   "key": "lines",
+   "photo": "/mnt/user-data/uploads/d0bfcf49-image.jpg",
+   "tag": "01  ·  부엌",
+   "title": "마주 보는 두 작업면",
+   "lines": [
+    "인조대리석 12T 슈가큐브 상판",
+    "조리대와 아일랜드를 같은 자재로"
+   ],
+   "fx": 0.5
+  },
+  {
+   "key": "island",
+   "photo": "/mnt/user-data/uploads/bac8864d-image.jpg",
+   "tag": "01  ·  부엌",
+   "title": "아일랜드 안쪽 수납",
+   "lines": [
+    "슬라이드 선반이 있는 가전 수납칸",
+    "서랍과 수납장을 함께 구성"
+   ],
+   "fx": 0.55
+  },
+  {
+   "key": "sink",
+   "photo": "/mnt/user-data/uploads/78dcba88-image.jpg",
+   "tag": "01  ·  부엌",
+   "title": "소르젠테 84 싱크볼",
+   "lines": [
+    "4Way 와이드 수전 HS730 니켈 반무광",
+    "인덕션 3구 · 플레인 침니후드 900"
+   ],
+   "fx": 0.12
+  },
+  {
+   "key": "entrance",
+   "photo": "/mnt/user-data/uploads/f7b19a45-image.jpg",
+   "tag": "02  ·  현관장",
+   "title": "플랫화이트 행잉 현관장",
+   "lines": [
+    "폭 1600 · 도어 4짝",
+    "하부를 띄워 자주 신는 신발을 아래에"
+   ],
+   "fy": 0.5
+  },
+  {
+   "key": "dressroom",
+   "photo": "/mnt/user-data/uploads/8403deb9-image.jpg",
+   "tag": "03  ·  드레스룸",
+   "title": "바흐 드레스룸 그레이 월넛",
+   "lines": [
+    "방 양쪽 벽에 마주 보는 8칸",
+    "가운데는 통로로"
+   ],
+   "fy": 0.5
+  },
+  {
+   "key": "dressroom_in",
+   "photo": "/mnt/user-data/uploads/08c10290-image.jpg",
+   "tag": "03  ·  드레스룸",
+   "title": "짧은장 2단 + 긴장",
+   "lines": [
+    "상의와 바지는 위아래 2단으로",
+    "긴 옷은 창가 쪽 긴장에"
+   ],
+   "fy": 0.5
+  }
+ ],
+ "summary_sub": "화이트 부엌·현관장에 그레이 월넛 드레스룸",
+ "summary": [
+  {
+   "name": "부엌",
+   "lines": [
+    "밀란100 무드화이트 · 인조대리석 12T 슈가큐브",
+    "소르젠테 84 싱크볼 · HS730 수전",
+    "인덕션 3구 HS513YD · 플레인 침니후드 900"
+   ]
+  },
+  {
+   "name": "현관장",
+   "lines": [
+    "플랫화이트 행잉형 · 선반장 800 + 짧은T형장 800"
+   ]
+  },
+  {
+   "name": "드레스룸",
+   "lines": [
+    "바흐 드레스룸 그레이 월넛 · 긴장 2칸 + 짧은장 6칸"
+   ]
+  }
+ ]
+}
