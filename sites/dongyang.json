@@ -1,0 +1,103 @@
+{
+ "out_dir": "/mnt/user-data/outputs/dongyang/ig",
+ "title": "이천 송정동 동양아파트",
+ "subtitle": "42평 욕실 2곳 리모델링",
+ "tagline": "아레나 크림 타일 · 니켈 무광 수전 · 조적 젠다이",
+ "tiles": [
+  {
+   "label": "공용욕실 전",
+   "photo": "/home/claude/w/dy/b_common.jpg",
+   "fy": 0.55
+  },
+  {
+   "label": "공용욕실 후",
+   "photo": "/home/claude/w/dy/a_common.jpg",
+   "fy": 0.5
+  },
+  {
+   "label": "안방욕실 전",
+   "photo": "/home/claude/w/dy/b_master.jpg",
+   "fy": 0.55
+  },
+  {
+   "label": "안방욕실 후",
+   "photo": "/home/claude/w/dy/a_master.jpg",
+   "fy": 0.55
+  }
+ ],
+ "slides": [
+  {
+   "key": "common",
+   "photo": "/home/claude/w/dy/a_common.jpg",
+   "before": "/home/claude/w/dy/b_common.jpg",
+   "inset_pos": "left",
+   "fx": 0.5,
+   "tag": "01  ·  공용욕실",
+   "title": "상부장으로 정리한 수납",
+   "lines": [
+    "욕조를 철거하고 샤워 공간으로 변경",
+    "뮤트 화이트 상부장 · AL 프레임 거울"
+   ]
+  },
+  {
+   "key": "light",
+   "photo": "/home/claude/w/dy/a_shower.jpg",
+   "fx": 0.5,
+   "tag": "02  ·  공용욕실 샤워부",
+   "title": "벽을 따라 흐르는 간접조명",
+   "lines": [
+    "유로 라인 간접조명 1800",
+    "니켈 무광 샤워수전 · 슬라이딩바"
+   ]
+  },
+  {
+   "key": "master",
+   "photo": "/home/claude/w/dy/a_master.jpg",
+   "before": "/home/claude/w/dy/b_master.jpg",
+   "inset_pos": "right",
+   "fx": 0.35,
+   "tag": "03  ·  안방욕실",
+   "title": "창을 살린 밝은 샤워 공간",
+   "lines": [
+    "아레나 크림 타일로 벽면 정리",
+    "욕조를 걷어내 넓어진 바닥"
+   ]
+  },
+  {
+   "key": "sink",
+   "photo": "/home/claude/w/dy/a_sink.jpg",
+   "fx": 0.5,
+   "tag": "04  ·  세면 · 양변기",
+   "title": "수건걸이형 세면기",
+   "lines": [
+    "EURO3 글램모던 세면기 · 원피스양변기 TY-200",
+    "세면수전 BSL-2001 니켈 무광"
+   ]
+  }
+ ],
+ "summary_sub": "크림 톤으로 맞춘 공용·안방욕실",
+ "summary": [
+  {
+   "name": "타일 · 공통",
+   "lines": [
+    "HS타일 아레나 크림 · 라이트그레이 줄눈",
+    "조적 젠다이(롱) · 평형 천장재 · 힘펠 플렉스 환풍기"
+   ]
+  },
+  {
+   "name": "도기 · 수전",
+   "lines": [
+    "원피스양변기 TY-200 · EURO3 글램모던 세면기",
+    "세면수전 BSL-2001 · 샤워수전 BSB-5005",
+    "슬라이딩바 DS-90900 · 라인육가"
+   ]
+  },
+  {
+   "name": "수납 · 조명",
+   "lines": [
+    "공용 : 뮤트 화이트 상부장 · 라인 간접조명",
+    "공용 4000K · 안방 5700K 원형 매립등"
+   ]
+  }
+ ]
+}

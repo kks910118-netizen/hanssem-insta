@@ -97,6 +97,14 @@ def make_photo(slide, base, out):
         od.line((0, y, W, y), fill=(30, 27, 24, a))
     im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
     d = ImageDraw.Draw(im); x = 58
+    if slide.get("before"):  # 욕실: 비포 인셋
+        iw, ih = 330, 412
+        ix = 34 if slide.get("inset_pos", "left") == "left" else W - 34 - iw
+        iy = 34
+        b = cover_crop(load(base, slide["before"]), iw / ih, slide.get("bfx", .5), slide.get("bfy", .5)).resize((iw, ih), Image.LANCZOS)
+        d.rectangle((ix - 6, iy - 6, ix + iw + 5, iy + ih + 5), fill=WHITE)
+        im.paste(b, (ix, iy)); d = ImageDraw.Draw(im)
+        pill(d, (ix + 14, iy + ih - 60), "시공 전", font("Bold", 26), DARK, WHITE)
     spaced(d, (x, 1070), slide["tag"], font("Medium", 27), (226, 218, 205), 4)
     d.text((x, 1112), slide["title"], font=font("Bold", 58), fill=WHITE)
     for i, ln in enumerate(slide["lines"]):
