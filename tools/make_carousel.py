@@ -137,6 +137,7 @@ def make_contact(out):
     d.text((116, 826), "상담 문의", font=font("Bold", 40), fill=WHITE)
     for i, ln in enumerate(["DM 으로 편하게 남겨주세요", "전체 시공 후기 · 자재 상세는", "프로필 링크의 네이버 블로그에서"]):
         d.text((116, 906 + i * 58 - (10 if i else 0)), ln, font=font("Regular", 35), fill=(232, 226, 216))
+    d.text((72, 1136), "네이버에서 '한샘 신이천대리점' 검색", font=font("Bold", 34), fill=BAR)
     d.text((72, 1232), "RD 김기수가 직접 시공 · 작성한 자사 시공사례입니다.", font=font("Regular", 27), fill=(150, 140, 126))
     c.save(out, quality=93, subsampling=0)
 

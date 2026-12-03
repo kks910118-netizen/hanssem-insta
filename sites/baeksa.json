@@ -1,0 +1,23 @@
+{
+ "out_dir": "/mnt/user-data/outputs/baeksa/ig",
+ "title": "이천 백사면 주택",
+ "subtitle": "ㄱ자 부엌 교체",
+ "tagline": "유로300 매트 매그놀리아 · 쿼츠화이트 상판",
+ "tiles": [
+  {"label":"ㄱ자 부엌","photo":"/home/claude/w/p/p2.jpg","fx":0.62},
+  {"label":"키큰 수납장","photo":"/home/claude/w/p/tall.jpg","fx":0.45},
+  {"label":"싱크볼 · 수전","photo":"/home/claude/w/p/sink.jpg","fx":0.5}
+ ],
+ "slides": [
+  {"key":"kitchen","photo":"/home/claude/w/p/p2.jpg","fx":0.6,"tag":"01  ·  부엌 전체","title":"유로300 매트 매그놀리아","lines":["무광의 부드러운 화이트 도어","흑니켈 C찬넬로 손잡이 없이 정리"]},
+  {"key":"cooktop","photo":"/home/claude/w/p/cook.jpg","fx":0.55,"tag":"02  ·  쿡탑 · 후드","title":"900 서랍 + 플레인 침니후드","lines":["쿡탑은 기존 제품에 맞춰 상판 타공","쿡탑 하부는 넓은 2단 서랍"]},
+  {"key":"sink","photo":"/home/claude/w/p/sink.jpg","fx":0.42,"tag":"03  ·  싱크볼 · 수전","title":"소르젠테 84 + HS610S","lines":["한샘 사각 싱크볼 CSQ84E","니켈 무광 입수전 · 식기건조대 900"]},
+  {"key":"tall","photo":"/home/claude/w/p/tall.jpg","fx":0.5,"tag":"04  ·  키큰 수납장","title":"가전을 위한 인출 선반 2단","lines":["밥솥·소형가전을 꺼내 쓰는 구성","상부 수납장과 하부 서랍까지"]}
+ ],
+ "summary_sub": "화이트 톤으로 정리한 ㄱ자 부엌",
+ "summary": [
+  {"name":"도어 · 상판","lines":["유로300 매트 매그놀리아 · 흑니켈 C찬넬","엔지니어드스톤 15T 쿼츠화이트"]},
+  {"name":"싱크 · 기기","lines":["소르젠테 84 싱크볼(CSQ84E) · 입수전 HS610S","플레인 침니후드 900 · 기존 쿡탑 재사용"]},
+  {"name":"수납","lines":["가전 키큰장(인출선반 2단) · 타이밍 이너서랍","수저분리함 · 칼꽂이 · 식기건조대 900"]}
+ ]
+}
